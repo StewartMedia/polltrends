@@ -1,0 +1,467 @@
+{
+  "ALP": {
+    "top": [
+      {
+        "query": "labor party",
+        "value": 100
+      },
+      {
+        "query": "one nation",
+        "value": 26
+      },
+      {
+        "query": "victorian election",
+        "value": 12
+      }
+    ],
+    "rising": [
+      {
+        "query": "victorian election",
+        "value": 550
+      }
+    ]
+  },
+  "LIB": {
+    "top": [
+      {
+        "query": "liberal",
+        "value": 100
+      },
+      {
+        "query": "liberal party",
+        "value": 66
+      },
+      {
+        "query": "liberal victoria",
+        "value": 17
+      },
+      {
+        "query": "liberal australia",
+        "value": 17
+      },
+      {
+        "query": "liberal candidate",
+        "value": 15
+      },
+      {
+        "query": "liberal party australia",
+        "value": 13
+      },
+      {
+        "query": "liberal party victoria",
+        "value": 13
+      },
+      {
+        "query": "one nation",
+        "value": 12
+      },
+      {
+        "query": "labour",
+        "value": 11
+      },
+      {
+        "query": "liberal leader",
+        "value": 9
+      },
+      {
+        "query": "one nation party",
+        "value": 8
+      },
+      {
+        "query": "how to vote",
+        "value": 8
+      },
+      {
+        "query": "labour party",
+        "value": 8
+      },
+      {
+        "query": "labor",
+        "value": 8
+      },
+      {
+        "query": "liberal how to vote",
+        "value": 8
+      },
+      {
+        "query": "liberal policies",
+        "value": 7
+      },
+      {
+        "query": "liberal party leader",
+        "value": 6
+      },
+      {
+        "query": "liberal party policies",
+        "value": 6
+      },
+      {
+        "query": "greens",
+        "value": 6
+      },
+      {
+        "query": "labor party",
+        "value": 6
+      },
+      {
+        "query": "liberal party of australia",
+        "value": 6
+      },
+      {
+        "query": "liberal party vic",
+        "value": 5
+      },
+      {
+        "query": "australian liberal party",
+        "value": 5
+      },
+      {
+        "query": "victorian liberal party",
+        "value": 5
+      },
+      {
+        "query": "greens party",
+        "value": 4
+      }
+    ],
+    "rising": [
+      {
+        "query": "how to vote",
+        "value": 728900
+      },
+      {
+        "query": "liberal party how to vote",
+        "value": 347850
+      },
+      {
+        "query": "liberal party how to vote card",
+        "value": 168150
+      },
+      {
+        "query": "libertarian party",
+        "value": 103050
+      },
+      {
+        "query": "liberal party preferences",
+        "value": 102100
+      },
+      {
+        "query": "liberal plan",
+        "value": 98450
+      },
+      {
+        "query": "labor policies",
+        "value": 97000
+      },
+      {
+        "query": "is coalition liberal",
+        "value": 90000
+      },
+      {
+        "query": "family first",
+        "value": 86400
+      },
+      {
+        "query": "peter dutton",
+        "value": 83150
+      },
+      {
+        "query": "labour dlp party",
+        "value": 80700
+      },
+      {
+        "query": "family first party",
+        "value": 79950
+      },
+      {
+        "query": "victorian election 2026",
+        "value": 78950
+      },
+      {
+        "query": "family first party victoria",
+        "value": 72950
+      },
+      {
+        "query": "what are the liberal party policies",
+        "value": 69400
+      },
+      {
+        "query": "paul lindemann",
+        "value": 57200
+      },
+      {
+        "query": "is the coalition liberal",
+        "value": 50550
+      },
+      {
+        "query": "labour dlp",
+        "value": 50300
+      },
+      {
+        "query": "vec",
+        "value": 46700
+      },
+      {
+        "query": "what does liberal party stand for",
+        "value": 46650
+      },
+      {
+        "query": "labor party policies",
+        "value": 45500
+      },
+      {
+        "query": "victorian socialists",
+        "value": 42800
+      },
+      {
+        "query": "one nation victoria policies",
+        "value": 39600
+      },
+      {
+        "query": "coalition victoria",
+        "value": 34050
+      },
+      {
+        "query": "australian democrats",
+        "value": 33700
+      }
+    ]
+  },
+  "NAT": {
+    "top": [
+      {
+        "query": "one nation",
+        "value": 100
+      }
+    ],
+    "rising": []
+  },
+  "GRN": {
+    "top": [
+      {
+        "query": "one nation",
+        "value": 100
+      },
+      {
+        "query": "how to vote",
+        "value": 96
+      },
+      {
+        "query": "victorian election",
+        "value": 49
+      }
+    ],
+    "rising": [
+      {
+        "query": "how to vote",
+        "value": 1500
+      },
+      {
+        "query": "victorian election",
+        "value": 700
+      }
+    ]
+  },
+  "PHON": {
+    "top": [
+      {
+        "query": "one nation victoria",
+        "value": 100
+      },
+      {
+        "query": "one nation party",
+        "value": 47
+      },
+      {
+        "query": "one nation australia",
+        "value": 42
+      },
+      {
+        "query": "what is one nation",
+        "value": 34
+      },
+      {
+        "query": "one nation candidates",
+        "value": 27
+      },
+      {
+        "query": "labour",
+        "value": 22
+      },
+      {
+        "query": "pauline hanson",
+        "value": 21
+      },
+      {
+        "query": "one nation policy",
+        "value": 21
+      },
+      {
+        "query": "greens",
+        "value": 19
+      },
+      {
+        "query": "victorian election",
+        "value": 19
+      },
+      {
+        "query": "pauline hanson one nation",
+        "value": 18
+      },
+      {
+        "query": "labor",
+        "value": 18
+      },
+      {
+        "query": "liberal party",
+        "value": 17
+      },
+      {
+        "query": "one nation candidates victoria",
+        "value": 14
+      },
+      {
+        "query": "one nation leader",
+        "value": 13
+      },
+      {
+        "query": "one nation policies victoria",
+        "value": 13
+      },
+      {
+        "query": "vic election",
+        "value": 13
+      },
+      {
+        "query": "one nation news",
+        "value": 12
+      },
+      {
+        "query": "one nation polls",
+        "value": 12
+      },
+      {
+        "query": "one nation polling",
+        "value": 10
+      },
+      {
+        "query": "one nation cartoon",
+        "value": 10
+      },
+      {
+        "query": "the greens",
+        "value": 10
+      },
+      {
+        "query": "one nation ad",
+        "value": 8
+      },
+      {
+        "query": "one nation abortion",
+        "value": 8
+      },
+      {
+        "query": "family first party",
+        "value": 4
+      }
+    ],
+    "rising": [
+      {
+        "query": "family first party",
+        "value": 55400
+      },
+      {
+        "query": "one nation ai ad",
+        "value": 43300
+      },
+      {
+        "query": "one nation cartoons",
+        "value": 28100
+      },
+      {
+        "query": "mike newman one nation",
+        "value": 23450
+      },
+      {
+        "query": "family first policies",
+        "value": 21250
+      },
+      {
+        "query": "labour dlp",
+        "value": 20400
+      },
+      {
+        "query": "one nation volunteer attacked",
+        "value": 18400
+      },
+      {
+        "query": "one nation bluey cartoon",
+        "value": 18250
+      },
+      {
+        "query": "victorian socialist party",
+        "value": 15850
+      },
+      {
+        "query": "secret harbour by election",
+        "value": 15800
+      },
+      {
+        "query": "turning point australia",
+        "value": 12100
+      },
+      {
+        "query": "victorian socialists policies",
+        "value": 9050
+      },
+      {
+        "query": "citizens party",
+        "value": 7900
+      },
+      {
+        "query": "victorian election results",
+        "value": 7500
+      },
+      {
+        "query": "one nation ad",
+        "value": 500
+      },
+      {
+        "query": "one nation cartoon",
+        "value": 500
+      },
+      {
+        "query": "one nation policies victoria",
+        "value": 300
+      },
+      {
+        "query": "victorian election",
+        "value": 180
+      },
+      {
+        "query": "the greens",
+        "value": 130
+      },
+      {
+        "query": "greens",
+        "value": 130
+      },
+      {
+        "query": "vic election",
+        "value": 120
+      },
+      {
+        "query": "liberal party",
+        "value": 100
+      },
+      {
+        "query": "one nation victoria",
+        "value": 70
+      },
+      {
+        "query": "labour",
+        "value": 50
+      }
+    ]
+  }
+}

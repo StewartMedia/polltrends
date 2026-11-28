@@ -1,0 +1,276 @@
+{
+  "timeframe": "now 7-d",
+  "geo": "AU-VIC",
+  "fetched_at": "2026-11-29T06:34:02+11:00",
+  "excluded": [
+    "NAT"
+  ],
+  "parties": {
+    "ALP": {
+      "top": [
+        {
+          "query": "labor party",
+          "value": 100
+        },
+        {
+          "query": "one nation",
+          "value": 50
+        }
+      ],
+      "rising": []
+    },
+    "LIB": {
+      "top": [
+        {
+          "query": "liberal",
+          "value": 100
+        },
+        {
+          "query": "liberal party",
+          "value": 54
+        },
+        {
+          "query": "liberal victoria",
+          "value": 20
+        },
+        {
+          "query": "liberal party victoria",
+          "value": 13
+        },
+        {
+          "query": "liberal australia",
+          "value": 12
+        },
+        {
+          "query": "one nation",
+          "value": 11
+        },
+        {
+          "query": "liberal policies",
+          "value": 10
+        },
+        {
+          "query": "labour",
+          "value": 10
+        },
+        {
+          "query": "liberal candidate",
+          "value": 8
+        },
+        {
+          "query": "liberal party australia",
+          "value": 8
+        },
+        {
+          "query": "how to vote",
+          "value": 8
+        },
+        {
+          "query": "liberal how to vote",
+          "value": 7
+        },
+        {
+          "query": "one nation party",
+          "value": 7
+        },
+        {
+          "query": "liberal party policies",
+          "value": 7
+        },
+        {
+          "query": "labor",
+          "value": 6
+        },
+        {
+          "query": "labour party",
+          "value": 6
+        },
+        {
+          "query": "liberal leader",
+          "value": 6
+        },
+        {
+          "query": "jess wilson",
+          "value": 6
+        },
+        {
+          "query": "coalition",
+          "value": 5
+        },
+        {
+          "query": "greens",
+          "value": 4
+        },
+        {
+          "query": "liberal party vic",
+          "value": 4
+        },
+        {
+          "query": "liberal policies victoria",
+          "value": 4
+        },
+        {
+          "query": "one nation victoria",
+          "value": 4
+        },
+        {
+          "query": "labor party",
+          "value": 4
+        },
+        {
+          "query": "liberal party leader",
+          "value": 3
+        }
+      ],
+      "rising": [
+        {
+          "query": "is coalition liberal",
+          "value": 350
+        },
+        {
+          "query": "is the coalition liberal",
+          "value": 300
+        },
+        {
+          "query": "coalition",
+          "value": 250
+        },
+        {
+          "query": "coalition victoria",
+          "value": 200
+        },
+        {
+          "query": "liberal immigration policy",
+          "value": 150
+        },
+        {
+          "query": "labor vs liberal",
+          "value": 150
+        },
+        {
+          "query": "liberal promises",
+          "value": 130
+        },
+        {
+          "query": "aaron lane",
+          "value": 120
+        },
+        {
+          "query": "what is liberal party offering",
+          "value": 120
+        },
+        {
+          "query": "ben carroll",
+          "value": 120
+        },
+        {
+          "query": "what does the liberal party stand for australia",
+          "value": 100
+        },
+        {
+          "query": "jess wilson",
+          "value": 70
+        },
+        {
+          "query": "liberal policies",
+          "value": 60
+        },
+        {
+          "query": "liberal policies victoria",
+          "value": 40
+        }
+      ]
+    },
+    "GRN": {
+      "top": [
+        {
+          "query": "how to vote",
+          "value": 100
+        },
+        {
+          "query": "one nation",
+          "value": 72
+        }
+      ],
+      "rising": []
+    },
+    "PHON": {
+      "top": [
+        {
+          "query": "one nation victoria",
+          "value": 100
+        },
+        {
+          "query": "how to vote",
+          "value": 56
+        },
+        {
+          "query": "liberal",
+          "value": 51
+        },
+        {
+          "query": "one nation seats",
+          "value": 50
+        },
+        {
+          "query": "one nation party",
+          "value": 41
+        },
+        {
+          "query": "what is one nation",
+          "value": 27
+        },
+        {
+          "query": "one nation election results",
+          "value": 23
+        },
+        {
+          "query": "greens",
+          "value": 17
+        },
+        {
+          "query": "liberal party",
+          "value": 16
+        },
+        {
+          "query": "one nation policies victoria",
+          "value": 12
+        },
+        {
+          "query": "coalition",
+          "value": 11
+        },
+        {
+          "query": "how many seats did one nation win",
+          "value": 6
+        },
+        {
+          "query": "did one nation win any seats",
+          "value": 3
+        }
+      ],
+      "rising": [
+        {
+          "query": "how many seats did one nation win",
+          "value": 124950
+        },
+        {
+          "query": "did one nation win any seats",
+          "value": 3250
+        },
+        {
+          "query": "one nation election results",
+          "value": 2050
+        },
+        {
+          "query": "one nation seats",
+          "value": 950
+        },
+        {
+          "query": "coalition",
+          "value": 80
+        }
+      ]
+    }
+  }
+}
