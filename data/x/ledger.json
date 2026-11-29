@@ -833,9 +833,34 @@
       "status": "posted",
       "at": "2026-11-29T06:34:40+11:00",
       "post_id": "2126761716881199114"
+    },
+    "weekly:2026-W48": {
+      "status": "posted",
+      "at": "2026-11-30T06:34:43+11:00",
+      "post_id": "2127124117111378085"
+    },
+    "spike:PHON:2026-11-28": {
+      "status": "skipped",
+      "at": "2026-11-30T06:34:43+11:00",
+      "reason": "daily cap"
+    },
+    "spike:LIB:2026-11-28": {
+      "status": "skipped",
+      "at": "2026-11-30T06:34:43+11:00",
+      "reason": "daily cap"
+    },
+    "spike:ALP:2026-11-28": {
+      "status": "skipped",
+      "at": "2026-11-30T06:34:43+11:00",
+      "reason": "daily cap"
+    },
+    "spike:GRN:2026-11-28": {
+      "status": "skipped",
+      "at": "2026-11-30T06:34:43+11:00",
+      "reason": "daily cap"
     }
   },
-  "updated": "2026-11-29T18:35:27+11:00",
+  "updated": "2026-11-30T06:34:43+11:00",
   "account": {
     "username": "poltrendsau",
     "verified_at": "2026-10-12T22:52:44+11:00"

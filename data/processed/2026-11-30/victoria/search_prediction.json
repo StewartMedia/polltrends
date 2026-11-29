@@ -1,0 +1,56 @@
+{
+  "assessment_date": "2026-11-30",
+  "source_date": "2026-11-28",
+  "source_snapshot": "2026-11-30",
+  "fetched_at": "2026-11-30T06:33:36+11:00",
+  "age_days": 2,
+  "stale": false,
+  "methodology_version": "search-pred-v1.2",
+  "clear_leader": true,
+  "predicted_primary_vote_leader": "PHON",
+  "prediction_text": "One Nation tipped to finish with the largest primary vote among the tracked parties under our experimental search-leadership hypothesis.",
+  "last7_avg": {
+    "ALP": 3.43,
+    "LIB": 6.57,
+    "NAT": 0.43,
+    "GRN": 5.71,
+    "PHON": 27.0
+  },
+  "momentum_pct_change": {
+    "ALP": 166.7,
+    "LIB": 253.8,
+    "NAT": null,
+    "GRN": 207.7,
+    "PHON": 186.4
+  },
+  "ranking_by_entity_interest": [
+    "PHON",
+    "LIB",
+    "GRN",
+    "ALP",
+    "NAT"
+  ],
+  "leading_days": 7,
+  "query_weight_vote_intent_pct": {
+    "ALP": 0.0,
+    "LIB": 4.6,
+    "GRN": 58.1,
+    "PHON": 13.6
+  },
+  "related_source_date": "2026-11-29",
+  "related_window": "7d",
+  "evidence": "One Nation leads on 7 of the last seven days. Observations end 2026-11-28.",
+  "hypothesis": "The sustained party-entity search leader will finish with the largest primary vote among tracked parties. This is an unvalidated hypothesis, not a calibrated election model.",
+  "counterarguments": [
+    "News or controversy can drive attention without support.",
+    "Search users are not a representative sample of voters.",
+    "National party topics filtered to Victoria can include federal political interest.",
+    "Leader and party indices use separate batches and cannot be compared as absolute volumes."
+  ],
+  "limitations": [
+    "No seat totals, winning probabilities or government-formation prediction. Liberal and Nationals are separate parties here.",
+    "Intent percentages are shares of sampled related-query weight within each party, not search counts or vote shares. They contextualise but do not change the call."
+  ],
+  "note_on_stale_or_missing": null,
+  "comparable_inputs": true
+}
