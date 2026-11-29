@@ -1,26 +1,26 @@
 {
   "date": "2026-11-29",
-  "finished_at": "2026-11-29T06:34:39+11:00",
+  "finished_at": "2026-11-29T18:35:26+11:00",
   "steps": {
     "trends_national": {
       "ok": true,
-      "seconds": 8.4
+      "seconds": 0.0
     },
     "trends_victoria": {
       "ok": true,
-      "seconds": 8.9
+      "seconds": 0.0
     },
     "trends_victoria_leaders": {
       "ok": true,
-      "seconds": 14.3
+      "seconds": 10.0
     },
     "trends_victoria_related_7d": {
       "ok": true,
-      "seconds": 15.1
+      "seconds": 0.0
     },
     "news_national": {
       "ok": true,
-      "seconds": 5.7
+      "seconds": 5.8
     },
     "news_victoria": {
       "ok": true,
@@ -28,7 +28,7 @@
     },
     "polls_victoria": {
       "ok": true,
-      "seconds": 1.1
+      "seconds": 0.9
     },
     "seat_model": {
       "ok": true,
@@ -36,7 +36,7 @@
     },
     "seat_news": {
       "ok": true,
-      "seconds": 22.8
+      "seconds": 22.7
     },
     "spikes_national": {
       "ok": true,
