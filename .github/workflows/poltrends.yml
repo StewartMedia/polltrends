@@ -6,18 +6,23 @@ name: PolTrends daily update
 # snapshot already exists, to stay well inside Google's rate limits).
 # A push that changes pipeline code also runs it, so code changes are tested in
 # CI and deployed straight away. The bot's own data/docs commits do not trigger it.
+#
+# PAUSED 30 Nov 2026: the Victorian election is over (28 Nov), so the site is
+# frozen as the final pre-election record. The schedule and push triggers are
+# off and X posting defaults to off. To resume, restore the triggers below
+# (see git history) and set X_POST_MODE back to live.
 on:
-  schedule:
-    - cron: '30 19 * * *'
-    - cron: '30 7 * * *'
-  push:
-    branches: [main]
-    paths:
-      - 'scripts/**'
-      - 'config/**'
-      - 'site/**'
-      - 'requirements.txt'
-      - '.github/workflows/poltrends.yml'
+  # schedule:
+  #   - cron: '30 19 * * *'
+  #   - cron: '30 7 * * *'
+  # push:
+  #   branches: [main]
+  #   paths:
+  #     - 'scripts/**'
+  #     - 'config/**'
+  #     - 'site/**'
+  #     - 'requirements.txt'
+  #     - '.github/workflows/poltrends.yml'
   workflow_dispatch:
     inputs:
       force_trends:
@@ -64,7 +69,7 @@ jobs:
         continue-on-error: true
         env:
           PYTHONUNBUFFERED: '1'
-          X_POST_MODE: ${{ vars.X_POST_MODE || 'live' }}
+          X_POST_MODE: ${{ vars.X_POST_MODE || 'off' }}
           X_API_KEY: ${{ secrets.X_API_KEY }}
           X_API_SECRET: ${{ secrets.X_API_SECRET }}
           X_ACCESS_TOKEN: ${{ secrets.X_ACCESS_TOKEN }}
